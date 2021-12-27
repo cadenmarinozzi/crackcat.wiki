@@ -39,10 +39,10 @@ let entry equal Th1sP4ssw0rd234
 `"XNMI"..: Takes a substring of the current entry in the memory from position N to the position M and puts it at position I of the current entry. ex: "X265", Th1sP4sP4sssw0rd234` \
 `"4".....: Puts the current entry in the memory at the end of the entry.` \
 `"6".....: Puts the current entry in the memory at the start of the entry.` \
-`"M".....: Sets the current memory entry to the current entry.` \
+`"M".....: Sets the current memory entry to the current entry.`
 
 ### Example Rules
-`l r [ } p2....................: t32dr0wss4ps1ht32dr0wss4ps1h` \
-`c $1 $2 $3....................: Th1sp4ssw0rd234123` \
-`u ] ] ] $1 $2 $3 s1i s4a s0o..: THiSPaSSWoRD123` \
-`M $5 $6 $7 d 4................: 567Th1sP4ssw0rd234Th1sP4ssw0rd234` \
+`l r [ } p2....................: t32dr0wss4ps1ht32dr0wss4ps1h
+c $1 $2 $3....................: Th1sp4ssw0rd234123
+u ] ] ] $1 $2 $3 s1i s4a s0o..: THiSPaSSWoRD123
+M $5 $6 $7 d 4................: 567Th1sP4ssw0rd234Th1sP4ssw0rd234`

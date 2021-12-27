@@ -42,7 +42,7 @@ let entry equal Th1sP4ssw0rd234
 `"M".....: Sets the current memory entry to the current entry.`
 
 ### Example Rules
-`l r [ } p2....................: t32dr0wss4ps1ht32dr0wss4ps1h
-c $1 $2 $3....................: Th1sp4ssw0rd234123
-u ] ] ] $1 $2 $3 s1i s4a s0o..: THiSPaSSWoRD123
-M $5 $6 $7 d 4................: 567Th1sP4ssw0rd234Th1sP4ssw0rd234`
+`l r [ } p2....................: t32dr0wss4ps1ht32dr0wss4ps1h` \
+`c $1 $2 $3....................: Th1sp4ssw0rd234123` \
+`u ] ] ] $1 $2 $3 s1i s4a s0o..: THiSPaSSWoRD123` \
+`M $5 $6 $7 d 4................: 567Th1sP4ssw0rd234Th1sP4ssw0rd234`

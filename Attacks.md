@@ -46,3 +46,6 @@ let entry equal Th1sP4ssw0rd234
 `c $1 $2 $3....................: Th1sp4ssw0rd234123` \
 `u ] ] ] $1 $2 $3 s1i s4a s0o..: THiSPaSSWoRD123` \
 `M $5 $6 $7 d 4................: 567Th1sP4ssw0rd234Th1sP4ssw0rd234`
+
+# Attack Modes
+crackcat has 2 attack modes currently. front-back and back-front. front-back will go from the start of the dictionary to the end of the dictionary whereas back-front will go from the end to the start.

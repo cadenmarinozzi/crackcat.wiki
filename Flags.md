@@ -106,7 +106,7 @@ If specified, sets the method that will be used to crack with. Bruteforce coming
 Usage: crackcat -cracking_mode left-right
 Value: string
 Default: left-right
-Allowed: left-right
+Allowed: left-right, right-left
 
 If specified, sets the mode that will be used to crack with.
 

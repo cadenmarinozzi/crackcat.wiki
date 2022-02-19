@@ -47,7 +47,7 @@ If specified, or the value is not equal to 0, sets the number of dictionary entr
 Usage: crackcat -algorithm sha512
 Value: string
 Default: sha256
-Allowed: md4, md5, sha1, sha224, sha3-224, sha256, sha3-256, sha384, sha3-384, sha512, sha3-512, auto
+Allowed: md4, md5, sha1, sha224, sha3-224, sha256, sha3-256, sha384, sha3-384, sha512, sha3-512, ripemd160, keccak256, keccak512, auto
 
 If specified, sets the hashing algorithm to crack with.
 

@@ -117,6 +117,13 @@ Default: false
 
 If specified, logs found passwords to the console. Only use this for small password lists or the console will be flooded.
 
+## sameline_logs
+Usage crackcat --sameline_logs
+Value: bool
+Default: true
+
+If specified, logs found passwords on the same line as the previous logged password.
+
 ### remove_found
 Usage: crackcat --remove_found
 Value: bool

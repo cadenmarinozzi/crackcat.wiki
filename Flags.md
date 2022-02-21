@@ -129,4 +129,11 @@ Usage: crackcat --remove_found
 Value: bool
 Default: true
 
+### benchmark_time
+Usage: crackcat -benchmark_time 5
+Value: int (seconds)
+Default: 1
+
+The max time that to benchmark for before cracking.
+
 If specified, removes found passwords from the password list.

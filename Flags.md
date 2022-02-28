@@ -10,10 +10,10 @@ If specified, sets the number of parallel threads crackcat will crack on. If the
 
 ### passwords
 Usage: crackcat -passwords ./passlists/passwords.txt
-Value: string (file path)
+Value: string (file path or url)
 Default: ./examples/big_passwords1.txt
 
-If specified, sets the file to read the passwords from.
+If specified, sets the file or url to read the passwords from.
 
 ### session
 Usage: crackcat -session cr4ckC4T!
@@ -24,17 +24,17 @@ If specified, sets the name of the current crackcat session. The session name is
 
 ### dictionary
 Usage: crackcat -dictionary ../../dict/rockyou.txt
-Value: string (file path)
+Value: string (file path or url)
 Default: ./examples/big_dictionary1.txt
 
-If specified, sets the file to read the dictionary entries from.
+If specified, sets the file or url to read the dictionary entries from.
 
 ### rules
 Usage: crackcat -rules ./cool_rules.rules
-Value: string (file path)
+Value: string (file path or url)
 Default: ./examples/small_rules1.txt
 
-If specified, sets the file to read the rules from.
+If specified, sets the file or url to read the rules from.
 
 ### cutoff
 Usage: crackcat -cutoff 10000
